@@ -10,5 +10,5 @@ Disallow: /tilda/event*
 Disallow:
 
 
-Sitemap: https://yana-a-lex-online.ru/sitemap.xml
-Sitemap: https://yana-a-lex-online.ru/sitemap-feeds.xml
+Sitemap: https://melnikova-pravo.ru/sitemap.xml
+Sitemap: https://melnikova-pravo.ru/sitemap-feeds.xml
