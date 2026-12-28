@@ -3,12 +3,12 @@
 	font-family: 'Georgia';
 	font-style: normal;
 	font-weight: 400;
-	src: local('Georgia'), url('https://static.tildacdn.com/fonts/georgia/georgia.woff2') format('woff2');
+	src: local('Georgia'), url('fonts/georgia.woff2') format('woff2');
 }
 /* Georgia Bold */
 @font-face {
 	font-family: 'Georgia';
 	font-style: normal;
 	font-weight: 700;
-	src: local('Georgia Bold'), url('https://static.tildacdn.com/fonts/georgia/georgia-bold.woff2') format('woff2');
+	src: local('Georgia Bold'), url('fonts/georgia-bold.woff2') format('woff2');
 }
